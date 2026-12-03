@@ -29,5 +29,14 @@
   "bugs": {
     "url": "https://github.com/ShadowsFall444/Lexi-6/issues"
   },
-  "homepage": "https://github.com/ShadowsFall444/Lexi-6#readme"
+  "homepage": "https://github.com/ShadowsFall444/Lexi-6#readme",
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "cpu-features",
+      "esbuild",
+      "llama.rn",
+      "node-pty",
+      "ssh2"
+    ]
+  }
 }

@@ -6,6 +6,9 @@
       "eas": {
         "projectId": "63ca74e0-e77c-4065-bc34-e3d9e6c33afc"
       }
+    },
+    "android": {
+      "package": "com.shadow444.myapp"
     }
   }
 }

@@ -52,3 +52,4 @@ lexi-apk-builds/
 node_modules/
 .expo/
 .env
+android/

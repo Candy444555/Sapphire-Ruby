@@ -12,7 +12,7 @@
   "private": true,
   "devDependencies": {
     "prettier": "^3.8.1",
-    "typescript": "~5.9.3"
+    "typescript": "~6.0.3"
   },
   "description": "",
   "main": "index.js",
@@ -38,5 +38,11 @@
       "node-pty",
       "ssh2"
     ]
+  },
+  "dependencies": {
+    "expo": "~58.1.1",
+    "expo-status-bar": "^58.0.5",
+    "react": "19.3.0",
+    "react-native": "^0.88.1"
   }
 }

@@ -1,1 +1,15 @@
-{"expo":{"name":"Sapphire-Ruby","slug":"sapphire-ruby","version":"1.0.0","android":{"package":"com.candy4445.sapphireruby"}}}
+{
+  "expo": {
+    "name": "Sapphire-Ruby",
+    "slug": "sapphire-ruby",
+    "version": "1.0.0",
+    "android": {
+      "package": "com.candy4445.sapphireruby"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "32a0ca91-2cdf-4d03-ad8a-97bbbc37cc44"
+      }
+    }
+  }
+}
